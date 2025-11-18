@@ -1,0 +1,5 @@
+{
+  "name": "Deductive Challenge Game",
+  "description": "A logic-based puzzle game to test your processing speed and deductive reasoning. A missing symbol must be identified in a grid based on the rule that no symbol can be repeated in any row or column.",
+  "requestFramePermissions": []
+}
